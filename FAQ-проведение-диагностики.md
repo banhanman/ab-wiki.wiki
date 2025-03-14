@@ -14,16 +14,27 @@
 | Апельсины | 
 
 
-<table style="border-collapse: collapse;">
-  <tr>
-    <td style="border: none; padding: 8px;">Ячейка 1</td>
-    <td style="border: none; padding: 8px;">Ячейка 2</td>
-  </tr>
-  <tr>
-    <td style="border: none; padding: 8px;">Ячейка 3</td>
-    <td style="border: none; padding: 8px;">Ячейка 4</td>
-  </tr>
-</table>
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8">
+    <title>Заголовок страницы</title>
+  </head>
+  <body>
+ 
+    <h4>Таблица с рамкой:</h4>
+    <table border="1">
+      <tr><td>Первая</td><td>строка</td></tr>
+      <tr><td>Вторая</td><td>строка</td></tr>
+    </table>
+    <h4>Таблица без рамки:</h4>
+    <table>
+      <tr><td>Первая</td><td>строка</td></tr>
+      <tr><td>Вторая</td><td>строка</td></tr>
+    </table>
+ 
+  </body>
+</html>
 
 
 
