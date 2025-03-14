@@ -1,6 +1,5 @@
 <table>
-     <tr>
-    <td style="border: 1px solid black; padding: 8px;">СМАРТ-ТЕРМИНАЛ</td>
+         <td style="border: 1px solid black; padding: 8px;">СМАРТ-ТЕРМИНАЛ</td>
 <td style="border: 1px solid black; padding: 8px;">НЬЮДЖЕР</td>
 <td style="border: 1px solid black; padding: 8px;">ФР</td>
   </tr>
