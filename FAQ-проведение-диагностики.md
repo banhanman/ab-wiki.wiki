@@ -50,15 +50,9 @@
   </tr>
   <tr>
     <td style="border: 1px solid black; padding: 8px;">Разъемы:</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid black; padding: 8px;">З/У:</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid black; padding: 8px;">АКБ:</td>
-  </tr>
-  <tr>
-    <td style="border: 1px solid black; padding: 8px;">Версия ПО:</td>
+      <td style="border: 1px solid black; padding: 8px;">З/У:</td>
+     <td style="border: 1px solid black; padding: 8px;">АКБ:</td>
+     <td style="border: 1px solid black; padding: 8px;">Версия ПО:</td>
   </tr>
   <tr>
     <td style="border: 1px solid black; padding: 8px;">ФН до:</td>
