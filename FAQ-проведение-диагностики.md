@@ -17,7 +17,12 @@
 <table style="border-collapse: collapse;">
   <tr>
     <td style="border: none; padding: 8px;">Ячейка 1</td>
-    <td colspan="2" style="border: none; padding: 8px;">Объединенные ячейки</td>
+  </tr>
+  <tr>
+    <td colspan="1" style="border: none; padding: 8px;">Объединенная ячейка</td>
+  </tr>
+  <tr>
+    <td style="border: none; padding: 8px;"></td>
   </tr>
 </table>
 
