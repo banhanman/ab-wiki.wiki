@@ -55,12 +55,13 @@
      <td style="border: 1px solid black; padding: 8px;">Версия ПО:</td>
   </tr>
   <tr>
-    <td style="border: 1px solid black; padding: 8px;">ФН до:</td>
+    <td>Первая строка<br>Вторая строка<br>Третья строка</td>
   </tr>
   <tr>
     <td style="border: 1px solid black; padding: 8px;">Примечания:</td>
   </tr>
 </table>
+
 
 
 
