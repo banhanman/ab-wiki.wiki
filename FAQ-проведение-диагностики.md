@@ -17,19 +17,12 @@
 <table>
     <caption>Человек-паук в кинематографической вселенной Marvel</caption>
     <thead>
-        <tr>
-            <th>Название</th>
-            <th>Оригинальное название</th>
-            <th>Год</th>
-            <th>Режиссёр</th>
+        <tr>                       
             <th>Продюсер</th>
         </tr>
     </thead>
     <tbody>
         <tr>
-            <td>Человек-паук: Возвращение домой</td>
-            <td>Spider-Man: Homecoming</td>
-            <td>2017</td>
             <td rowspan="3">Джон Уоттс</td>
             <td rowspan="3">Кевин Файги и Эми Паскаль</td>
         </tr>
