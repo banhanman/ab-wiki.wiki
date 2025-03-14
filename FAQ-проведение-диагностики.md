@@ -8,29 +8,7 @@
 
 
 <html>
-<head>
-<style>
-table {
-  border-collapse: collapse;
-  width: 100%;
-  background-color: #333; /* Dark background color */
-  color: white;          /* White text color */
-}
-
-th, td {
-  border: 1px solid #555; /* Slightly lighter border color */
-  padding: 8px;
-  text-align: left;
-}
-
-th {
-  background-color: #444; /* Slightly darker header background */
-  font-weight: bold;
-}
-</style>
-</head>
 <body>
-
 <table>
   <thead>
     <tr>
