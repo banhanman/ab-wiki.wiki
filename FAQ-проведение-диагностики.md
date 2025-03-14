@@ -15,12 +15,36 @@
 
 
 <table>
-      <tr><td>Первая</td><td>строка</td></tr>
-      <tr><td>Вторая</td><td>строка</td></tr>
-    </table>
- 
-  </body>
-</html>
+    <caption>Человек-паук в кинематографической вселенной Marvel</caption>
+    <thead>
+        <tr>
+            <th>Название</th>
+            <th>Оригинальное название</th>
+            <th>Год</th>
+            <th>Режиссёр</th>
+            <th>Продюсер</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>Человек-паук: Возвращение домой</td>
+            <td>Spider-Man: Homecoming</td>
+            <td>2017</td>
+            <td rowspan="3">Джон Уоттс</td>
+            <td rowspan="3">Кевин Файги и Эми Паскаль</td>
+        </tr>
+        <tr>
+            <td>Человек-паук: Вдали от дома</td>
+            <td>Spider-Man: Far From Home</td>
+            <td>2019</td>
+        </tr>
+        <tr>
+            <td>Человек-паук: Нет пути домой</td>
+            <td>Spider-Man: No Way Home</td>
+            <td>2021</td>
+        </tr>
+    </tbody>
+</table>
 
 
 
