@@ -22,6 +22,6 @@
 ## POSCENTER
 - [[Центр загрузок Poscenter]]
 
-
+## 
 mkdir -p docs/getting-started  # Группа + подгруппа
 touch docs/getting-started/install.md
