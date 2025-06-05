@@ -1,22 +1,10 @@
-import os
-
-pages = [
-    "Продукт-Установка-Windows",
-    "Продукт-Установка-Linux",
-    "API-Методы-GetUser"
-]
-
-group_index = {}
-for page in pages:
-    group, subgroup, _ = page.split('-', 2)
-    group_index.setdefault(group, {}).setdefault(subgroup, []).append(page)
-
-with open('_Sidebar.md', 'w') as f:
-    f.write("# Навигация\n\n")
-    for group, subgroups in group_index.items():
-        f.write(f"- **{group}**\n")
-        for subgroup, pages in subgroups.items():
-            f.write(f"  - [{subgroup}](/{group}-{subgroup}-Главная)\n")
+Home.md
+_Sidebar.md
+Продукт-Главная.md
+Продукт-Установка-Главная.md
+Продукт-Установка-Windows.md
+API-Методы-Главная.md
+API-Методы-GetUser.md
 
 
 ## FAQ проведение диагностики 
