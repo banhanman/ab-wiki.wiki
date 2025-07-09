@@ -1,0 +1,1 @@
+* [Центр загрузок Poscenter](https://github.com/banhanman/ab-wiki/wiki/%D0%A6%D0%B5%D0%BD%D1%82%D1%80-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BE%D0%BA-Poscenter)
