@@ -5,5 +5,7 @@
 
 Подкидываем в кассу новый АКБ и проверяем с подключенным ЗУ процесс заряда, несколько раз заряжаем от 0 до 100%. Если дефект сохраняется или касса вовсе перестала включаться, то меняем элемент LM358-MR (отмечен на фото ниже, находится он под защитной пластиной)
 
+![image](https://github.com/user-attachments/assets/f16f9afe-a5a7-4d74-a120-d43e2eedb7a5)
 
-https://wiki.yandex.ru/wiki-ab-service/obshhie---faq/sigma-8/.files/img6719.png
+![image](https://github.com/user-attachments/assets/ad2bd8c7-9cc6-4d89-81fd-7d7b647c4b1a)
+
