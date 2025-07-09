@@ -1,6 +1,1 @@
-* [АТОЛ ViVA II mini. Рябь матрицы](https://github.com/banhanman/ab-wiki/wiki/%D0%90%D0%A2%D0%9E%D0%9B-ViVA-II-mini.-%D0%A0%D1%8F%D0%B1%D1%8C-%D0%BC%D0%B0%D1%82%D1%80%D0%B8%D1%86%D1%8B)
-* [АТОЛ T-100. Настройка BIOS для Ubuntu](https://github.com/banhanman/ab-wiki/wiki/%D0%90%D0%A2%D0%9E%D0%9B-T-100.-%D0%9D%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-BIOS-%D0%B4%D0%BB%D1%8F-Ubuntu)
-* [АТОЛ Strike. Отладка через ADB](https://github.com/banhanman/ab-wiki/wiki/%D0%90%D0%A2%D0%9E%D0%9B-Strike.-%D0%9E%D1%82%D0%BB%D0%B0%D0%B4%D0%BA%D0%B0-%D1%87%D0%B5%D1%80%D0%B5%D0%B7-ADB)
-* [АТОЛ Optima. Проблемы с загрузкой](https://github.com/banhanman/ab-wiki/wiki/%D0%90%D0%A2%D0%9E%D0%9B-Optima.-%D0%9F%D1%80%D0%BE%D0%B1%D0%BB%D0%B5%D0%BC%D1%8B-%D1%81-%D0%B7%D0%B0%D0%B3%D1%80%D1%83%D0%B7%D0%BA%D0%BE%D0%B9)
-* [Windows POSReady 7. Очистка папки WinSxS](https://github.com/banhanman/ab-wiki/wiki/Windows-POSReady-7.-%D0%9E%D1%87%D0%B8%D1%81%D1%82%D0%BA%D0%B0-%D0%BF%D0%B0%D0%BF%D0%BA%D0%B8-WinSxS)
-* [Windows 10. Очистка папки WinSxS](https://github.com/banhanman/ab-wiki/wiki/Windows-10.-%D0%9E%D1%87%D0%B8%D1%81%D1%82%D0%BA%D0%B0-%D0%BF%D0%B0%D0%BF%D0%BA%D0%B8-WinSxS)
+* [PAYPOS PRO частичный разбор](https://github.com/banhanman/ab-wiki/wiki/PAYPOS-PRO-%D1%87%D0%B0%D1%81%D1%82%D0%B8%D1%87%D0%BD%D1%8B%D0%B9-%D1%80%D0%B0%D0%B7%D0%B1%D0%BE%D1%80)
